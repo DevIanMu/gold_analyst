@@ -1,0 +1,39 @@
+# 核心依赖
+fastapi==0.104.1
+uvicorn[standard]==0.24.0.post1
+
+# 数据库
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pymongo==4.6.1
+redis==5.0.1
+
+# 数据处理
+pandas==2.1.4
+numpy==1.26.2
+TA-Lib==0.4.26
+
+# 金融数据接口
+fredapi==0.5.1
+
+# AI服务
+volcengine-python-sdk[ark]==1.0.117
+
+# 爬虫
+scrapy==2.11.2
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# 任务调度
+APScheduler==3.10.4
+
+# 其他
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# 开发依赖
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
